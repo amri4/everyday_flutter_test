@@ -20,9 +20,6 @@ jobs:
       - name: Check Flutter
         run: flutter --version
 
-      - name: Create Flutter project
-        run: flutter create --org com.everyday everyday
-
       - name: Save Flutter source
         run: |
           git config user.name "github-actions[bot]"
