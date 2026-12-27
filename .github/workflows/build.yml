@@ -19,4 +19,10 @@ jobs:
         run: flutter --version
 
       - name: Create Flutter project
-        run: flutter create --org
+        run: flutter create --org com.everyday everyday
+
+      - name: Build Android APK
+        run: flutter build apk --release
+        working-directory: everyday
+
+      - name:
