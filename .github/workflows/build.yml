@@ -17,3 +17,6 @@ jobs:
 
       - name: Check Flutter
         run: flutter --version
+
+      - name: Create Flutter project
+        run: flutter create --org
