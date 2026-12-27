@@ -12,4 +12,5 @@ jobs:
 
       - name: Setup Flutter
         uses: subosito/flutter-action@v2
-        
+        with:
+          channel: stable
