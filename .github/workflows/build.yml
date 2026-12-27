@@ -3,6 +3,8 @@ on:
   workflow_dispatch
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 jobs:
   build:
@@ -41,3 +43,8 @@ jobs:
         with:
           name: Everyday-APK
           path: everyday/build/app/outputs/flutter-apk/app-release.apk
+
+      - name: Upload Web Preview
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: everyday/build/web
