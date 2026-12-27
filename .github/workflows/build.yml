@@ -23,19 +23,9 @@ jobs:
         run: flutter --version
 
       - name: Build Flutter Web
-        run: flutter build web --release
+        run: flutter build web --release --base-href "/everyday-flutter-test/"
         working-directory: everyday
       
-      - name: Build Android APK
-        run: flutter build apk --release
-        working-directory: everyday
-
-      - name: Upload APK
-        uses: actions/upload-artifact@v4
-        with:
-          name: Everyday-APK
-          path: everyday/build/app/outputs/flutter-apk/app-release.apk
-
       - name: Upload Web Preview
         uses: actions/upload-pages-artifact@v3
         with:
