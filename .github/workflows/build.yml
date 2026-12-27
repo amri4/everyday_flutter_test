@@ -25,4 +25,8 @@ jobs:
         run: flutter build apk --release
         working-directory: everyday
 
-      - name:
+      - name: Upload APK
+        uses: actions/upload-artifact@4
+        with:
+          name: Everyday-APK
+          path: everyday/build/app/outputs/flutter-apk/app-release.apk
